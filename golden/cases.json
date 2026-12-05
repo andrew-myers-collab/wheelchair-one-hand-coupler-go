@@ -1,0 +1,167 @@
+{
+  "cases": [
+    {
+      "name": "stress_ref_clean_json",
+      "note": "clean case: reference preset, no material",
+      "args": [
+        "stress",
+        "REF-6x23",
+        "--push-n",
+        "100",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stress_ref_print_a_json",
+      "note": "planted defect: plastic material gives CPL101",
+      "args": [
+        "stress",
+        "REF-6x23",
+        "--push-n",
+        "100",
+        "--material",
+        "DEMO-PRINT-A",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stress_ref_print_a_text",
+      "note": "text report of the README quick start",
+      "args": [
+        "stress",
+        "REF-6x23",
+        "--push-n",
+        "100",
+        "--material",
+        "DEMO-PRINT-A"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stress_metal_k_high_json",
+      "note": "CPL102 warning with metal material",
+      "args": [
+        "stress",
+        "REF-6x23",
+        "--push-n",
+        "100",
+        "--k",
+        "0.9",
+        "--material",
+        "DEMO-METAL-B",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stress_short_zero_push_json",
+      "note": "edge case: zero push force (CPL103) and short engagement (CPL013)",
+      "args": [
+        "stress",
+        "SHORT-6x23",
+        "--push-n",
+        "0",
+        "--format",
+        "json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "stress_file_cpl010_json",
+      "note": "planted defect: parameter file with CPL010",
+      "args": [
+        "stress",
+        "samples/invalid/cpl010.json",
+        "--push-n",
+        "100",
+        "--format",
+        "json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "stress_eight32_text",
+      "note": "edge case: eight splines, custom rim and peak",
+      "args": [
+        "stress",
+        "EIGHT-32",
+        "--push-n",
+        "250",
+        "--rim-mm",
+        "300",
+        "--peak",
+        "1.5",
+        "--k",
+        "0.75"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "check_my",
+      "note": "clean parameter file",
+      "args": [
+        "check",
+        "samples/my.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "check_cpl010",
+      "note": "planted defect",
+      "args": [
+        "check",
+        "samples/invalid/cpl010.json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check_cpl011",
+      "note": "planted defect",
+      "args": [
+        "check",
+        "samples/invalid/cpl011.json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check_cpl012",
+      "note": "planted defect",
+      "args": [
+        "check",
+        "samples/invalid/cpl012.json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check_cpl014_warning",
+      "note": "warning only, exit 0",
+      "args": [
+        "check",
+        "samples/invalid/cpl014_warning.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "check_cpl015",
+      "note": "planted defect",
+      "args": [
+        "check",
+        "samples/invalid/cpl015.json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "presets",
+      "note": "preset check and parameter set file",
+      "args": [
+        "presets"
+      ],
+      "exit": 0
+    }
+  ]
+}

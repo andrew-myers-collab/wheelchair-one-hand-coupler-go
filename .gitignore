@@ -1,0 +1,6 @@
+# Build output
+*.exe
+*.test
+*.wasm
+/wheelchair-one-hand-coupler-go
+demo-output.txt

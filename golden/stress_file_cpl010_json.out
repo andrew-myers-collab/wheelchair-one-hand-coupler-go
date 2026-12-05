@@ -1,0 +1,1 @@
+{"preset": "cpl010", "inputs": {"push_n": 100.0, "rim_mm": 265.0, "peak": 2.0, "k": 0.5, "material": null}, "findings": [{"id": "CPL010", "severity": "error", "message": "splines do not fit around the minor circle"}], "notice": "Demonstration only. Not load rated. Not a medical device."}

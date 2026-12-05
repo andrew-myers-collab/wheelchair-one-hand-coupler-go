@@ -1,0 +1,4 @@
+REF-6x23: T 53.0 N*m | p 80.1 MPa | tau_tooth 12.0 MPa | tau_shaft 22.2 MPa
+  ratios vs DEMO-PRINT-A (example numbers): bearing 4.01, tooth shear 0.80, shaft shear 1.48
+  CPL101 warning: calculated stress is above the entered allowable
+Demonstration only. Not load rated. Not a medical device.
