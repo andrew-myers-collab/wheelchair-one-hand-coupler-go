@@ -2,6 +2,8 @@
 
 # wheelchair-one-hand-coupler-go
 
+[![ci](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler-go/actions/workflows/ci.yml)
+
 A Go port of `wheelchair-one-hand-coupler` (Python). Same rules, same rule IDs, same rounding, same exit codes,
 and the same results on the same synthetic data. Standard library only.
 
